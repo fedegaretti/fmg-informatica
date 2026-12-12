@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="hh5VPIVeS5T-1AzTXphBS2WS5BXFn53B_unwK-Bku84" />
     <title>FMG INFORMATICA | Servicio Técnico de Computadoras y Notebooks en Quilmes</title>
-    <meta name="description" content="Servicio técnico especializado de computadoras y notebooks en Quilmes, Buenos Aires. Formateo e instalación de sistema operativo, cambio a disco SSD, limpieza interna, pasta térmica, armado y optimización de PC, diagnóstico y respaldo de archivos con garantía.">
-    <meta name="keywords" content="servicio técnico computadoras Quilmes, reparación de PC Quilmes, reparación de notebooks Quilmes, formateo Windows Quilmes, cambio a disco SSD Quilmes, limpieza interna PC pasta térmica Quilmes, armado de PC Quilmes, diagnóstico reparación computadoras Quilmes, respaldo archivos, FMG Informatica">
+    <meta name="description" content="Servicio técnico especializado de computadoras y notebooks en Quilmes, Buenos Aires. Mantenimiento preventivo, diagnóstico y reparación, actualización a SSD y RAM, formateo e instalación de sistema operativo, armado de PC a medida y backup con garantía.">
+    <meta name="keywords" content="servicio técnico computadoras Quilmes, reparación de PC Quilmes, reparación de notebooks Quilmes, formateo Windows Quilmes, cambio a disco SSD Quilmes, limpieza interna PC pasta térmica Quilmes, armado de PC a medida Quilmes, diagnóstico reparación computadoras Quilmes, backup respaldo archivos, FMG Informatica">
     <meta name="robots" content="index, follow">
     <meta name="author" content="FMG INFORMATICA">
     <meta name="geo.region" content="AR-B">
@@ -20,7 +20,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fmginformatica.com.ar">
     <meta property="og:title" content="FMG INFORMATICA | Servicio Técnico de Computadoras en Quilmes">
-    <meta property="og:description" content="Reparación, mantenimiento, limpieza interna, formateo, armado de PC y actualización a SSD en Quilmes, Buenos Aires. Trabajos con garantía.">
+    <meta property="og:description" content="Reparación, mantenimiento preventivo, limpieza interna, formateo, armado de PC a medida y actualización a SSD en Quilmes, Buenos Aires. Trabajos con garantía.">
     <meta property="og:site_name" content="FMG INFORMATICA">
 
     <!-- Twitter Cards -->
@@ -35,7 +35,7 @@
       "@type": "LocalBusiness",
       "name": "FMG INFORMATICA",
       "url": "https://fmginformatica.com.ar",
-      "description": "Servicio técnico de computadoras y notebooks en Quilmes, Buenos Aires. Formateo e instalación de sistema operativo, actualización a disco SSD y memoria RAM, limpieza interna y cambio de pasta térmica, armado y optimización de PC, diagnóstico y reparación de fallas, respaldo y recuperación de archivos con garantía.",
+      "description": "Servicio técnico de computadoras y notebooks en Quilmes, Buenos Aires. Mantenimiento preventivo, diagnóstico y reparación, actualización a SSD y RAM, formateo e instalación de sistema operativo, armado de PC a medida y backup con garantía.",
       "paymentAccepted": ["Efectivo", "Transferencia"],
       "currenciesAccepted": "ARS",
       "address": {
@@ -52,12 +52,12 @@
         "@type": "OfferCatalog",
         "name": "Servicios Técnicos de Computadoras y Notebooks en Quilmes",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Formateo e Instalación de Sistema Operativo" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Actualización a Disco SSD y Memoria RAM" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Limpieza Interna y Cambio de Pasta Térmica" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Armado y Optimización de PC" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico y Reparación de Fallas" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Respaldo y Recuperación de Archivos" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mantenimiento Preventivo" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico y Reparación" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Actualización a SSD y RAM" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Formateo e Instalación de SO" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Armado de PC a Medida" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Backup y Respaldo" } }
         ]
       }
     }
@@ -69,7 +69,7 @@
     <!-- Google Fonts: Orbitron + Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <script>
         tailwind.config = {
@@ -82,6 +82,7 @@
                     colors: {
                         fmg: {
                             black: '#0A0A0A',
+                            surface: '#121212',
                             card: '#1A1A1A',
                             cardHover: '#222222',
                             border: '#262626',
@@ -110,6 +111,21 @@
             background-size: 44px 44px;
         }
 
+        /* Estado activo de tarjetas seleccionables del cotizador */
+        .quote-service-card.is-selected,
+        .quote-device-card.is-selected {
+            border-color: #38B6FF;
+            background-color: rgba(56, 182, 255, 0.10);
+            box-shadow: 0 0 26px rgba(56, 182, 255, 0.18);
+        }
+
+        .quote-service-card.is-selected .check-badge,
+        .quote-device-card.is-selected .check-badge {
+            background-color: #38B6FF;
+            border-color: #38B6FF;
+            color: #0A0A0A;
+        }
+
         /* Acordeón suave y accesible */
         .accordion-panel {
             display: grid;
@@ -133,11 +149,11 @@
     <div id="toast" role="status" aria-live="polite"
          class="fixed top-24 left-1/2 -translate-x-1/2 -translate-y-6 opacity-0 pointer-events-none z-50 transition-all duration-300 bg-fmg-card border border-fmg-cyan/70 text-white px-5 py-3 rounded-full shadow-2xl flex items-center justify-center gap-2.5 max-w-xs w-max">
         <span class="w-2 h-2 rounded-full bg-fmg-cyan shrink-0"></span>
-        <span id="toast-text" class="text-xs font-medium text-white text-center">Servicio cargado en el cotizador</span>
+        <span id="toast-text" class="text-xs font-medium text-white text-center">Servicio seleccionado</span>
     </div>
 
     <!-- =========================================================
-         HEADER MINIMALISTA STICKY CENTRADO
+         BARRA DE NAVEGACIÓN FIJA SUPERIOR CENTRADA
     ========================================================== -->
     <header class="sticky top-0 z-40 bg-fmg-black/95 backdrop-blur-md border-b border-fmg-border">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-center relative">
@@ -165,19 +181,23 @@
                     </span>
                 </a>
 
-                <!-- Navegación Desktop Centrada -->
+                <!-- Enlaces Centrados Desktop -->
                 <nav aria-label="Navegación principal" class="hidden md:flex items-center justify-center gap-6 text-xs font-medium text-fmg-gray">
                     <a href="#servicios" class="hover:text-white transition-colors">Servicios</a>
+                    <a href="#proceso" class="hover:text-white transition-colors">Cómo Trabajamos</a>
                     <a href="#trabajos" class="hover:text-white transition-colors">Trabajos</a>
-                    <a href="#cotizador" class="hover:text-white transition-colors">Cotizador</a>
-                    <a href="#preguntas" class="hover:text-white transition-colors">Preguntas</a>
+                    <a href="#presupuesto" class="hover:text-white transition-colors">Presupuesto</a>
+                    <a href="#faq" class="hover:text-white transition-colors">Preguntas</a>
                 </nav>
 
-                <!-- Botón Píldora WhatsApp -->
-                <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta%20por%20mi%20equipo."
+                <!-- Botón Píldora CONTACTANOS -->
+                <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta%20por%20mi%20equipo%20en%20Quilmes."
                    target="_blank" rel="noopener noreferrer"
-                   class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-bold text-[11px] tracking-[0.12em] uppercase transition-colors">
-                    CONTACTANOS
+                   class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-bold text-[11px] tracking-[0.12em] uppercase transition-colors">
+                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                    </svg>
+                    <span>CONTACTANOS</span>
                 </a>
             </div>
 
@@ -193,14 +213,18 @@
         <!-- Menú Mobile Centrado -->
         <div id="mobile-nav" class="hidden md:hidden bg-fmg-card border-t border-fmg-border px-4 py-5 space-y-1.5 text-center">
             <a href="#servicios" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Servicios</a>
+            <a href="#proceso" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Cómo Trabajamos</a>
             <a href="#trabajos" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Trabajos</a>
-            <a href="#cotizador" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Cotizador</a>
-            <a href="#preguntas" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Preguntas</a>
+            <a href="#presupuesto" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Presupuesto</a>
+            <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-white hover:bg-fmg-black"><span class="text-fmg-cyan mr-2">»</span>Preguntas</a>
             <div class="pt-2">
-                <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta%20por%20mi%20equipo."
+                <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta%20por%20mi%20equipo%20en%20Quilmes."
                    target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center justify-center px-7 py-3 rounded-full bg-fmg-cyan text-fmg-black font-display font-bold text-xs tracking-[0.12em] uppercase">
-                    CONTACTANOS
+                   class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-fmg-cyan text-fmg-black font-display font-bold text-xs tracking-[0.12em] uppercase">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                    </svg>
+                    <span>CONTACTANOS</span>
                 </a>
             </div>
         </div>
@@ -208,7 +232,7 @@
 
     <main>
         <!-- =========================================================
-             HERO 100% CENTRADO
+             HERO CENTRADO (QUILMES, BUENOS AIRES)
         ========================================================== -->
         <section id="inicio" class="relative tech-grid border-b border-fmg-border py-16 sm:py-24">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
@@ -232,24 +256,24 @@
                 </div>
 
                 <!-- Marca y Ubicación Exclusiva -->
-                <span class="font-display font-black text-xl sm:text-2xl tracking-[0.2em] text-white uppercase mb-3">
+                <span class="font-display font-extrabold text-xl sm:text-2xl tracking-[0.2em] text-white uppercase mb-3">
                     FMG INFORMATICA
                 </span>
 
                 <div class="inline-flex items-center justify-center gap-2.5 px-5 py-1.5 rounded-full bg-fmg-card border border-fmg-border mb-6">
                     <span class="w-2 h-2 rounded-full bg-fmg-cyan"></span>
-                    <span class="font-display text-[11px] font-medium tracking-[0.14em] text-fmg-cyan uppercase">
-                        QUILMES · BUENOS AIRES
+                    <span class="font-display text-[11px] font-semibold tracking-[0.14em] text-fmg-cyan uppercase">
+                        QUILMES, BUENOS AIRES
                     </span>
                 </div>
 
                 <!-- Título Principal -->
-                <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-[0.06em] leading-[1.18] uppercase mb-4">
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-[0.06em] leading-[1.18] uppercase mb-4">
                     SERVICIO TÉCNICO DE <span class="text-fmg-cyan block sm:inline">COMPUTADORAS Y NOTEBOOKS</span>
                 </h1>
 
                 <p class="text-base sm:text-lg text-fmg-gray max-w-2xl mx-auto leading-relaxed mb-9">
-                    Reparación, mantenimiento preventivo, optimización y armado a medida en Quilmes, Buenos Aires. Traé tu equipo hoy y dejalo funcionando como nuevo.
+                    Reparación, mantenimiento preventivo, optimización y armado de PC a medida en Quilmes, Buenos Aires. Soluciones concretas con respaldo técnico y atención directa.
                 </p>
 
                 <!-- Lista Centrada de 4 Diferenciales con Viñeta » -->
@@ -257,7 +281,7 @@
                     <ul class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-6 font-display font-bold text-xs sm:text-[13px] tracking-[0.08em] text-white uppercase">
                         <li class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-fmg-card border border-fmg-border">
                             <span class="text-fmg-cyan font-bold text-base leading-none">»</span>
-                            <span>DIAGNÓSTICO PRECISO</span>
+                            <span>PRESUPUESTO SIN CARGO</span>
                         </li>
                         <li class="flex items-center justify-center gap-2.5 py-3 px-4 rounded-xl bg-fmg-card border border-fmg-border">
                             <span class="text-fmg-cyan font-bold text-base leading-none">»</span>
@@ -274,12 +298,15 @@
                     </ul>
                 </div>
 
-                <!-- Botón Píldora Principal CONTACTANOS -->
+                <!-- Botón Píldora Principal CONTACTANOS con ícono WhatsApp -->
                 <div class="flex items-center justify-center mb-8">
                     <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20consultar%20por%20mi%20equipo%20en%20Quilmes."
                        target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center px-10 py-4 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-black text-xs sm:text-sm tracking-[0.14em] uppercase transition-colors">
-                        CONTACTANOS
+                       class="inline-flex items-center justify-center gap-3 px-10 py-4 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-extrabold text-xs sm:text-sm tracking-[0.14em] uppercase transition-colors shadow-lg shadow-fmg-cyan/20">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                        </svg>
+                        <span>CONTACTANOS</span>
                     </a>
                 </div>
 
@@ -292,115 +319,6 @@
                     <span class="w-3.5 h-3.5 rounded-full border-[1.5px] border-fmg-cyan"></span>
                 </div>
 
-            </div>
-        </section>
-
-        <!-- =========================================================
-             ¿QUÉ LE PASA A TU EQUIPO? (#diagnostico)
-        ========================================================== -->
-        <section id="diagnostico" class="py-16 sm:py-20 border-b border-fmg-border">
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-2xl mx-auto text-center mb-12">
-                    <span class="font-display text-xs font-medium tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
-                        DIAGNÓSTICO RÁPIDO
-                    </span>
-                    <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-[0.06em] uppercase mb-3">
-                        ¿QUÉ LE PASA A <span class="text-fmg-cyan">TU EQUIPO?</span>
-                    </h2>
-                    <p class="text-sm sm:text-base text-fmg-gray">
-                        Seleccioná el síntoma que presenta tu computadora o notebook para cargar automáticamente la solución recomendada en el cotizador.
-                    </p>
-                </div>
-
-                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                    <!-- Síntoma 1 -->
-                    <button type="button"
-                            onclick="aplicarSintoma('Actualización a Disco SSD y Memoria RAM', 'Mi equipo tarda mucho en prender o abrir programas. Quisiera consultar por mejora de velocidad.')"
-                            class="group text-center rounded-2xl bg-fmg-card hover:bg-fmg-cardHover border border-fmg-border hover:border-fmg-cyan p-6 transition-all flex flex-col items-center justify-between">
-                        <div class="flex flex-col items-center">
-                            <div class="w-12 h-12 rounded-full border border-fmg-cyan flex items-center justify-center text-fmg-cyan mb-5 mx-auto">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                                </svg>
-                            </div>
-                            <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                                <span class="text-fmg-cyan mr-1">»</span> TARDA MUCHO EN PRENDER
-                            </h3>
-                            <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed mb-5">
-                                Demora varios minutos en iniciar el sistema o se congela al abrir programas.
-                            </p>
-                        </div>
-                        <span class="font-display text-[11px] font-bold tracking-wider text-fmg-cyan uppercase inline-flex items-center justify-center gap-1.5">
-                            Cotizar solución →
-                        </span>
-                    </button>
-
-                    <!-- Síntoma 2 -->
-                    <button type="button"
-                            onclick="aplicarSintoma('Limpieza Interna y Cambio de Pasta Térmica', 'Mi equipo calienta mucho o hace ruido fuerte en los ventiladores.')"
-                            class="group text-center rounded-2xl bg-fmg-card hover:bg-fmg-cardHover border border-fmg-border hover:border-fmg-cyan p-6 transition-all flex flex-col items-center justify-between">
-                        <div class="flex flex-col items-center">
-                            <div class="w-12 h-12 rounded-full border border-fmg-cyan flex items-center justify-center text-fmg-cyan mb-5 mx-auto">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/>
-                                </svg>
-                            </div>
-                            <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                                <span class="text-fmg-cyan mr-1">»</span> CALIENTA O HACE RUIDO FUERTE
-                            </h3>
-                            <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed mb-5">
-                                Eleva temperatura, los coolers suenan al máximo o se apaga por protección térmica.
-                            </p>
-                        </div>
-                        <span class="font-display text-[11px] font-bold tracking-wider text-fmg-cyan uppercase inline-flex items-center justify-center gap-1.5">
-                            Cotizar limpieza →
-                        </span>
-                    </button>
-
-                    <!-- Síntoma 3 -->
-                    <button type="button"
-                            onclick="aplicarSintoma('Diagnóstico y Reparación de Fallas', 'Tengo pantalla azul, errores de sistema o el equipo no inicia correctamente.')"
-                            class="group text-center rounded-2xl bg-fmg-card hover:bg-fmg-cardHover border border-fmg-border hover:border-fmg-cyan p-6 transition-all flex flex-col items-center justify-between">
-                        <div class="flex flex-col items-center">
-                            <div class="w-12 h-12 rounded-full border border-fmg-cyan flex items-center justify-center text-fmg-cyan mb-5 mx-auto">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-                                </svg>
-                            </div>
-                            <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                                <span class="text-fmg-cyan mr-1">»</span> PANTALLA AZUL O FALLAS DE SISTEMA
-                            </h3>
-                            <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed mb-5">
-                                Errores al iniciar, reinicios inesperados o fallos de hardware y software.
-                            </p>
-                        </div>
-                        <span class="font-display text-[11px] font-bold tracking-wider text-fmg-cyan uppercase inline-flex items-center justify-center gap-1.5">
-                            Cotizar revisión →
-                        </span>
-                    </button>
-
-                    <!-- Síntoma 4 -->
-                    <button type="button"
-                            onclick="aplicarSintoma('Armado y Optimización de PC', 'Quiero mejorar el rendimiento de mi equipo para trabajar o jugar, o armar una PC a medida.')"
-                            class="group text-center rounded-2xl bg-fmg-card hover:bg-fmg-cardHover border border-fmg-border hover:border-fmg-cyan p-6 transition-all flex flex-col items-center justify-between">
-                        <div class="flex flex-col items-center">
-                            <div class="w-12 h-12 rounded-full border border-fmg-cyan flex items-center justify-center text-fmg-cyan mb-5 mx-auto">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
-                                </svg>
-                            </div>
-                            <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                                <span class="text-fmg-cyan mr-1">»</span> MEJORAR RENDIMIENTO PARA TRABAJAR O JUGAR
-                            </h3>
-                            <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed mb-5">
-                                Ampliación de componentes o armado completo de PC según tu presupuesto.
-                            </p>
-                        </div>
-                        <span class="font-display text-[11px] font-bold tracking-wider text-fmg-cyan uppercase inline-flex items-center justify-center gap-1.5">
-                            Cotizar mejora →
-                        </span>
-                    </button>
-                </div>
             </div>
         </section>
 
@@ -426,35 +344,57 @@
                 </div>
 
                 <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- 01. FORMATEO E INSTALACIÓN DE SISTEMA OPERATIVO -->
+                    <!-- 01. MANTENIMIENTO PREVENTIVO -->
                     <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
                         <div class="flex flex-col items-center">
                             <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">01</span>
                             <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
                                 <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                    <rect x="14" y="14" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
-                                    <rect x="34" y="14" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
-                                    <rect x="14" y="34" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
-                                    <rect x="34" y="34" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
+                                    <circle cx="32" cy="32" r="18" stroke="#38B6FF" stroke-width="2.5"/>
+                                    <circle cx="32" cy="32" r="4" stroke="#38B6FF" stroke-width="2.2"/>
+                                    <path d="M32 14C36 18 36 24 32 28M50 32C46 36 40 36 36 32M32 50C28 46 28 40 32 36M14 32C18 28 24 28 28 32" stroke="#38B6FF" stroke-width="2.2" stroke-linecap="round"/>
                                 </svg>
                             </div>
                             <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
-                                <span class="text-fmg-cyan mr-1.5">»</span>FORMATEO E INSTALACIÓN DE SISTEMA OPERATIVO
+                                <span class="text-fmg-cyan mr-1.5">»</span>MANTENIMIENTO PREVENTIVO
                             </h3>
                             <p class="text-sm text-fmg-gray leading-relaxed mb-6">
-                                Instalación limpia de Windows 10 u 11, carga de controladores oficiales, programas esenciales y configuración de arranque ágil.
+                                Limpieza interna profunda de disipadores, coolers y fuentes, junto con renovación de pasta térmica de alto rendimiento para evitar recalentamientos.
                             </p>
                         </div>
-                        <button type="button" onclick="seleccionarServicio('Formateo e Instalación de Sistema Operativo')"
+                        <button type="button" onclick="cotizarDesdeServicio('Mantenimiento Preventivo')"
                                 class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            Cotizar este servicio
+                            Cotizar este servicio »
                         </button>
                     </article>
 
-                    <!-- 02. ACTUALIZACIÓN A DISCO SSD Y MEMORIA RAM -->
+                    <!-- 02. DIAGNÓSTICO Y REPARACIÓN -->
                     <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
                         <div class="flex flex-col items-center">
                             <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">02</span>
+                            <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
+                                <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path d="M32 14L48 20V32C48 42.5 41.2 49.6 32 52C22.8 49.6 16 42.5 16 32V20L32 14Z" stroke="#38B6FF" stroke-width="2.5" stroke-linejoin="round"/>
+                                    <path d="M25 32L30 37L40 27" stroke="#38B6FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
+                                <span class="text-fmg-cyan mr-1.5">»</span>DIAGNÓSTICO Y REPARACIÓN
+                            </h3>
+                            <p class="text-sm text-fmg-gray leading-relaxed mb-6">
+                                Detección precisa de fallas de hardware o software, solución a pantallas azules, reinicios inesperados, eliminación de virus y cambio de componentes.
+                            </p>
+                        </div>
+                        <button type="button" onclick="cotizarDesdeServicio('Diagnóstico y Reparación')"
+                                class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
+                            Cotizar este servicio »
+                        </button>
+                    </article>
+
+                    <!-- 03. ACTUALIZACIÓN A SSD Y RAM -->
+                    <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
+                        <div class="flex flex-col items-center">
+                            <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">03</span>
                             <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
                                 <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                     <rect x="16" y="14" width="32" height="36" rx="3" stroke="#38B6FF" stroke-width="2.5"/>
@@ -464,46 +404,47 @@
                                 </svg>
                             </div>
                             <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
-                                <span class="text-fmg-cyan mr-1.5">»</span>ACTUALIZACIÓN A DISCO SSD Y MEMORIA RAM
+                                <span class="text-fmg-cyan mr-1.5">»</span>ACTUALIZACIÓN A SSD Y RAM
                             </h3>
                             <p class="text-sm text-fmg-gray leading-relaxed mb-6">
-                                Reemplazo de discos mecánicos lentos por unidades SSD y ampliación de memoria RAM para multiplicar la velocidad de respuesta.
+                                Reemplazo de discos rígidos lentos por unidades de estado sólido SSD y ampliación de memoria RAM para acelerar el encendido y la fluidez diaria.
                             </p>
                         </div>
-                        <button type="button" onclick="seleccionarServicio('Actualización a Disco SSD y Memoria RAM')"
+                        <button type="button" onclick="cotizarDesdeServicio('Actualización a SSD y RAM')"
                                 class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            Cotizar este servicio
+                            Cotizar este servicio »
                         </button>
                     </article>
 
-                    <!-- 03. LIMPIEZA INTERNA Y CAMBIO DE PASTA TÉRMICA -->
-                    <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
-                        <div class="flex flex-col items-center">
-                            <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">03</span>
-                            <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
-                                <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                    <circle cx="32" cy="32" r="18" stroke="#38B6FF" stroke-width="2.5"/>
-                                    <circle cx="32" cy="32" r="4" stroke="#38B6FF" stroke-width="2.2"/>
-                                    <path d="M32 14C36 18 36 24 32 28M50 32C46 36 40 36 36 32M32 50C28 46 28 40 32 36M14 32C18 28 24 28 28 32" stroke="#38B6FF" stroke-width="2.2" stroke-linecap="round"/>
-                                </svg>
-                            </div>
-                            <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
-                                <span class="text-fmg-cyan mr-1.5">»</span>LIMPIEZA INTERNA Y CAMBIO DE PASTA TÉRMICA
-                            </h3>
-                            <p class="text-sm text-fmg-gray leading-relaxed mb-6">
-                                Desarme y remoción profunda de polvo en disipadores, ventiladores y fuentes, junto con renovación de pasta térmica de alto rendimiento.
-                            </p>
-                        </div>
-                        <button type="button" onclick="seleccionarServicio('Limpieza Interna y Cambio de Pasta Térmica')"
-                                class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            Cotizar este servicio
-                        </button>
-                    </article>
-
-                    <!-- 04. ARMADO Y OPTIMIZACIÓN DE PC -->
+                    <!-- 04. FORMATEO E INSTALACIÓN DE SO -->
                     <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
                         <div class="flex flex-col items-center">
                             <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">04</span>
+                            <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
+                                <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <rect x="14" y="14" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
+                                    <rect x="34" y="14" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
+                                    <rect x="14" y="34" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
+                                    <rect x="34" y="34" width="16" height="16" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
+                                <span class="text-fmg-cyan mr-1.5">»</span>FORMATEO E INSTALACIÓN DE SO
+                            </h3>
+                            <p class="text-sm text-fmg-gray leading-relaxed mb-6">
+                                Instalación limpia de Windows 10 u 11, configuración de drivers oficiales, paquetes de oficina y optimización completa del arranque.
+                            </p>
+                        </div>
+                        <button type="button" onclick="cotizarDesdeServicio('Formateo e Instalación de SO')"
+                                class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
+                            Cotizar este servicio »
+                        </button>
+                    </article>
+
+                    <!-- 05. ARMADO DE PC A MEDIDA -->
+                    <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
+                        <div class="flex flex-col items-center">
+                            <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">05</span>
                             <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
                                 <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                     <rect x="12" y="14" width="16" height="36" rx="2" stroke="#38B6FF" stroke-width="2.5"/>
@@ -514,42 +455,19 @@
                                 </svg>
                             </div>
                             <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
-                                <span class="text-fmg-cyan mr-1.5">»</span>ARMADO Y OPTIMIZACIÓN DE PC
+                                <span class="text-fmg-cyan mr-1.5">»</span>ARMADO DE PC A MEDIDA
                             </h3>
                             <p class="text-sm text-fmg-gray leading-relaxed mb-6">
-                                Ensamblado completo a medida para oficina, diseño o gaming. Gestión prolija de cables, ajuste de sistema y pruebas de estabilidad.
+                                Asesoramiento de compatibilidad y ensamblado prolijo para oficina, estudio, diseño o gaming, con gestión de cables y pruebas de estabilidad.
                             </p>
                         </div>
-                        <button type="button" onclick="seleccionarServicio('Armado y Optimización de PC')"
+                        <button type="button" onclick="cotizarDesdeServicio('Armado de PC a Medida')"
                                 class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            Cotizar este servicio
+                            Cotizar este servicio »
                         </button>
                     </article>
 
-                    <!-- 05. DIAGNÓSTICO Y REPARACIÓN DE FALLAS -->
-                    <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
-                        <div class="flex flex-col items-center">
-                            <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">05</span>
-                            <div class="w-16 h-16 rounded-full border border-fmg-cyan flex items-center justify-center mb-5 mx-auto">
-                                <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                    <path d="M32 14L48 20V32C48 42.5 41.2 49.6 32 52C22.8 49.6 16 42.5 16 32V20L32 14Z" stroke="#38B6FF" stroke-width="2.5" stroke-linejoin="round"/>
-                                    <path d="M25 32L30 37L40 27" stroke="#38B6FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </div>
-                            <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
-                                <span class="text-fmg-cyan mr-1.5">»</span>DIAGNÓSTICO Y REPARACIÓN DE FALLAS
-                            </h3>
-                            <p class="text-sm text-fmg-gray leading-relaxed mb-6">
-                                Detección de fallos en hardware o software, eliminación de virus y malware, reparación de arranque y reemplazo de componentes dañados.
-                            </p>
-                        </div>
-                        <button type="button" onclick="seleccionarServicio('Diagnóstico y Reparación de Fallas')"
-                                class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            Cotizar este servicio
-                        </button>
-                    </article>
-
-                    <!-- 06. RESPALDO Y RECUPERACIÓN DE ARCHIVOS -->
+                    <!-- 06. BACKUP Y RESPALDO -->
                     <article class="rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan p-7 transition-colors flex flex-col items-center justify-between text-center">
                         <div class="flex flex-col items-center">
                             <span class="font-display text-xs font-bold tracking-widest text-fmg-gray mb-3">06</span>
@@ -561,15 +479,15 @@
                                 </svg>
                             </div>
                             <h3 class="font-display font-bold text-base sm:text-lg text-white tracking-wider uppercase mb-3">
-                                <span class="text-fmg-cyan mr-1.5">»</span>RESPALDO Y RECUPERACIÓN DE ARCHIVOS
+                                <span class="text-fmg-cyan mr-1.5">»</span>BACKUP Y RESPALDO
                             </h3>
                             <p class="text-sm text-fmg-gray leading-relaxed mb-6">
-                                Copia de seguridad ordenada de fotos, documentos y carpetas personales, y extracción de archivos desde discos con fallas.
+                                Resguardo ordenado de tus fotos, documentos y carpetas importantes antes de cualquier intervención, y recuperación de archivos desde discos dañados.
                             </p>
                         </div>
-                        <button type="button" onclick="seleccionarServicio('Respaldo y Recuperación de Archivos')"
+                        <button type="button" onclick="cotizarDesdeServicio('Backup y Respaldo')"
                                 class="w-full py-3 px-5 rounded-full bg-fmg-black hover:bg-fmg-cyan text-fmg-cyan hover:text-fmg-black border border-fmg-cyan font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            Cotizar este servicio
+                            Cotizar este servicio »
                         </button>
                     </article>
                 </div>
@@ -582,55 +500,55 @@
         <section id="proceso" class="py-16 sm:py-20 border-b border-fmg-border">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto mb-14">
-                    <span class="font-display text-xs font-medium tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
+                    <span class="font-display text-xs font-semibold tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
                         METODOLOGÍA DE TALLER
                     </span>
                     <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-[0.06em] uppercase mb-3">
                         CÓMO <span class="text-fmg-cyan">TRABAJAMOS</span>
                     </h2>
                     <p class="text-sm sm:text-base text-fmg-gray">
-                        Un circuito simple y transparente desde el primer mensaje hasta la entrega de tu computadora.
+                        Un circuito claro y transparente desde tu consulta inicial hasta la entrega del equipo probado.
                     </p>
                 </div>
 
                 <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
                     <div class="rounded-2xl bg-fmg-card border border-fmg-border p-6 flex flex-col items-center text-center">
-                        <span class="font-display font-black text-2xl text-fmg-cyan block mb-4">01</span>
+                        <span class="font-display font-extrabold text-2xl text-fmg-cyan block mb-4">01</span>
                         <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
                             <span class="text-fmg-cyan mr-1">»</span> CONSULTA POR WHATSAPP
                         </h3>
                         <p class="text-sm text-fmg-gray leading-relaxed">
-                            Nos escribís por WhatsApp detallando el equipo y el inconveniente para coordinar la recepción en Quilmes.
+                            Armás tu consulta en segundos desde la web y coordinamos por WhatsApp el ingreso de tu equipo en Quilmes.
                         </p>
                     </div>
 
                     <div class="rounded-2xl bg-fmg-card border border-fmg-border p-6 flex flex-col items-center text-center">
-                        <span class="font-display font-black text-2xl text-fmg-cyan block mb-4">02</span>
+                        <span class="font-display font-extrabold text-2xl text-fmg-cyan block mb-4">02</span>
                         <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                            <span class="text-fmg-cyan mr-1">»</span> DIAGNÓSTICO Y PRESUPUESTO CLARO
+                            <span class="text-fmg-cyan mr-1">»</span> DIAGNÓSTICO Y PRESUPUESTO SIN CARGO
                         </h3>
                         <p class="text-sm text-fmg-gray leading-relaxed">
-                            Revisamos tu computadora o notebook y te pasamos el presupuesto detallado antes de comenzar cualquier tarea.
+                            Evaluamos tu computadora o notebook y te informamos el presupuesto exacto sin compromiso antes de iniciar.
                         </p>
                     </div>
 
                     <div class="rounded-2xl bg-fmg-card border border-fmg-border p-6 flex flex-col items-center text-center">
-                        <span class="font-display font-black text-2xl text-fmg-cyan block mb-4">03</span>
+                        <span class="font-display font-extrabold text-2xl text-fmg-cyan block mb-4">03</span>
                         <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                            <span class="text-fmg-cyan mr-1">»</span> REPARACIÓN Y MANTENIMIENTO EN QUILMES
+                            <span class="text-fmg-cyan mr-1">»</span> REPARACIÓN EN QUILMES
                         </h3>
                         <p class="text-sm text-fmg-gray leading-relaxed">
-                            Ejecutamos el servicio técnico en nuestro taller en Quilmes cuidando cada componente e información personal.
+                            Realizamos la reparación, limpieza o actualización en nuestro taller en Quilmes cuidando cada componente.
                         </p>
                     </div>
 
                     <div class="rounded-2xl bg-fmg-card border border-fmg-cyan/40 p-6 flex flex-col items-center text-center">
-                        <span class="font-display font-black text-2xl text-fmg-cyan block mb-4">04</span>
+                        <span class="font-display font-extrabold text-2xl text-fmg-cyan block mb-4">04</span>
                         <h3 class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase mb-2.5">
-                            <span class="text-fmg-cyan mr-1">»</span> PRUEBAS DE RENDIMIENTO Y ENTREGA CON GARANTÍA
+                            <span class="text-fmg-cyan mr-1">»</span> PRUEBAS Y ENTREGA CON GARANTÍA
                         </h3>
                         <p class="text-sm text-fmg-gray leading-relaxed">
-                            Verificamos temperaturas, estabilidad y velocidad general antes de realizar la entrega con garantía.
+                            Verificamos temperaturas, estabilidad y velocidad general antes de entregarte el equipo con garantía.
                         </p>
                     </div>
                 </div>
@@ -638,35 +556,35 @@
         </section>
 
         <!-- =========================================================
-             TRABAJOS REALIZADOS (#trabajos - GALERÍA + LIGHTBOX)
+             TRABAJOS REALIZADOS (#trabajos - GALERÍA 4:3 + LIGHTBOX)
         ========================================================== -->
         <section id="trabajos" class="py-16 sm:py-24 border-b border-fmg-border">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="max-w-2xl mx-auto text-center mb-14">
-                    <span class="font-display text-xs font-medium tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
+                    <span class="font-display text-xs font-semibold tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
                         GALERÍA DEL TALLER · QUILMES
                     </span>
                     <h2 class="font-display font-bold text-2xl sm:text-4xl text-white tracking-[0.06em] uppercase mb-3">
                         TRABAJOS <span class="text-fmg-cyan">REALIZADOS</span>
                     </h2>
                     <p class="text-sm sm:text-base text-fmg-gray">
-                        Equipos reales atendidos y puestos a punto en Quilmes. Tocá cualquier trabajo para ver la imagen ampliada.
+                        Equipos reales atendidos y puestos a punto en Quilmes. Tocá cualquier tarjeta para ver la imagen ampliada.
                     </p>
                 </div>
 
                 <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                     <!-- TRABAJO 1 -->
                     <article onclick="abrirLightbox(this)"
-                             data-title="Armado y Optimización de PC"
-                             data-desc="Ensamblado completo a medida, ordenamiento de cables y pruebas de rendimiento en Quilmes."
+                             data-title="Armado de PC a Medida"
+                             data-desc="Ensamblado completo, ordenamiento de cables y pruebas de rendimiento en Quilmes."
                              class="work-card group cursor-pointer rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan overflow-hidden transition-all flex flex-col text-center">
-                        <div class="relative aspect-[4/3] w-full bg-[#141414] border-b border-fmg-border overflow-hidden flex items-center justify-center">
+                        <div class="relative aspect-[4/3] w-full bg-fmg-surface border-b border-fmg-border overflow-hidden flex items-center justify-center">
                             <img src="trabajo-1.jpg"
-                                 alt="Armado y optimización de PC en Quilmes - FMG INFORMATICA"
+                                 alt="Armado de PC a medida en Quilmes - FMG INFORMATICA"
                                  loading="lazy"
                                  onerror="mostrarRespaldoFoto(this)"
                                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
-                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-[#141414] border border-[#262626]">
+                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-fmg-surface">
                                 <div class="w-12 h-12 rounded-full border border-fmg-cyan/70 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -679,7 +597,7 @@
                         </div>
                         <div class="p-6 flex-1 flex flex-col items-center justify-center text-center">
                             <h3 class="font-display font-bold text-sm sm:text-base text-white tracking-wider uppercase mb-2">
-                                <span class="text-fmg-cyan mr-1.5">»</span>ARMADO Y OPTIMIZACIÓN DE PC
+                                <span class="text-fmg-cyan mr-1.5">»</span>ARMADO DE PC A MEDIDA
                             </h3>
                             <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed">
                                 Ensamblado completo, ordenamiento de cables y pruebas de rendimiento.
@@ -689,16 +607,16 @@
 
                     <!-- TRABAJO 2 -->
                     <article onclick="abrirLightbox(this)"
-                             data-title="Limpieza Interna y Pasta Térmica"
+                             data-title="Mantenimiento Preventivo y Pasta Térmica"
                              data-desc="Remoción profunda de polvo en disipadores y renovación de pasta térmica en Quilmes."
                              class="work-card group cursor-pointer rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan overflow-hidden transition-all flex flex-col text-center">
-                        <div class="relative aspect-[4/3] w-full bg-[#141414] border-b border-fmg-border overflow-hidden flex items-center justify-center">
+                        <div class="relative aspect-[4/3] w-full bg-fmg-surface border-b border-fmg-border overflow-hidden flex items-center justify-center">
                             <img src="trabajo-2.jpg"
-                                 alt="Limpieza interna y cambio de pasta térmica en Quilmes - FMG INFORMATICA"
+                                 alt="Mantenimiento preventivo y cambio de pasta térmica en Quilmes - FMG INFORMATICA"
                                  loading="lazy"
                                  onerror="mostrarRespaldoFoto(this)"
                                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
-                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-[#141414] border border-[#262626]">
+                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-fmg-surface">
                                 <div class="w-12 h-12 rounded-full border border-fmg-cyan/70 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -711,7 +629,7 @@
                         </div>
                         <div class="p-6 flex-1 flex flex-col items-center justify-center text-center">
                             <h3 class="font-display font-bold text-sm sm:text-base text-white tracking-wider uppercase mb-2">
-                                <span class="text-fmg-cyan mr-1.5">»</span>LIMPIEZA INTERNA Y PASTA TÉRMICA
+                                <span class="text-fmg-cyan mr-1.5">»</span>MANTENIMIENTO PREVENTIVO
                             </h3>
                             <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed">
                                 Remoción profunda de polvo en disipadores y renovación de pasta térmica.
@@ -724,13 +642,13 @@
                              data-title="Actualización a Disco SSD y Sistema"
                              data-desc="Instalación de almacenamiento sólido, sistema operativo limpio y respaldo de archivos en Quilmes."
                              class="work-card group cursor-pointer rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan overflow-hidden transition-all flex flex-col text-center">
-                        <div class="relative aspect-[4/3] w-full bg-[#141414] border-b border-fmg-border overflow-hidden flex items-center justify-center">
+                        <div class="relative aspect-[4/3] w-full bg-fmg-surface border-b border-fmg-border overflow-hidden flex items-center justify-center">
                             <img src="trabajo-3.jpg"
                                  alt="Actualización a disco SSD en Quilmes - FMG INFORMATICA"
                                  loading="lazy"
                                  onerror="mostrarRespaldoFoto(this)"
                                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
-                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-[#141414] border border-[#262626]">
+                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-fmg-surface">
                                 <div class="w-12 h-12 rounded-full border border-fmg-cyan/70 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -743,7 +661,7 @@
                         </div>
                         <div class="p-6 flex-1 flex flex-col items-center justify-center text-center">
                             <h3 class="font-display font-bold text-sm sm:text-base text-white tracking-wider uppercase mb-2">
-                                <span class="text-fmg-cyan mr-1.5">»</span>ACTUALIZACIÓN A DISCO SSD Y SISTEMA
+                                <span class="text-fmg-cyan mr-1.5">»</span>ACTUALIZACIÓN A SSD Y SISTEMA
                             </h3>
                             <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed">
                                 Instalación de almacenamiento sólido, sistema operativo limpio y respaldo de archivos.
@@ -756,13 +674,13 @@
                              data-title="Mantenimiento de Notebook"
                              data-desc="Limpieza de cooler interno, revisión térmica y ampliación de memoria RAM en Quilmes."
                              class="work-card group cursor-pointer rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan overflow-hidden transition-all flex flex-col text-center">
-                        <div class="relative aspect-[4/3] w-full bg-[#141414] border-b border-fmg-border overflow-hidden flex items-center justify-center">
+                        <div class="relative aspect-[4/3] w-full bg-fmg-surface border-b border-fmg-border overflow-hidden flex items-center justify-center">
                             <img src="trabajo-4.jpg"
                                  alt="Mantenimiento de notebook en Quilmes - FMG INFORMATICA"
                                  loading="lazy"
                                  onerror="mostrarRespaldoFoto(this)"
                                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
-                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-[#141414] border border-[#262626]">
+                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-fmg-surface">
                                 <div class="w-12 h-12 rounded-full border border-fmg-cyan/70 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -785,16 +703,16 @@
 
                     <!-- TRABAJO 5 -->
                     <article onclick="abrirLightbox(this)"
-                             data-title="Diagnóstico y Reparación de Fallas"
-                             data-desc="Control de componentes internos, fuente de alimentación y unidades de almacenamiento en Quilmes."
+                             data-title="Diagnóstico y Reparación"
+                             data-desc="Control de componentes internos, fuente de alimentación y almacenamiento en Quilmes."
                              class="work-card group cursor-pointer rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan overflow-hidden transition-all flex flex-col text-center">
-                        <div class="relative aspect-[4/3] w-full bg-[#141414] border-b border-fmg-border overflow-hidden flex items-center justify-center">
+                        <div class="relative aspect-[4/3] w-full bg-fmg-surface border-b border-fmg-border overflow-hidden flex items-center justify-center">
                             <img src="trabajo-5.jpg"
                                  alt="Diagnóstico y reparación de hardware en Quilmes - FMG INFORMATICA"
                                  loading="lazy"
                                  onerror="mostrarRespaldoFoto(this)"
                                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
-                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-[#141414] border border-[#262626]">
+                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-fmg-surface">
                                 <div class="w-12 h-12 rounded-full border border-fmg-cyan/70 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -807,7 +725,7 @@
                         </div>
                         <div class="p-6 flex-1 flex flex-col items-center justify-center text-center">
                             <h3 class="font-display font-bold text-sm sm:text-base text-white tracking-wider uppercase mb-2">
-                                <span class="text-fmg-cyan mr-1.5">»</span>DIAGNÓSTICO Y REPARACIÓN DE FALLAS
+                                <span class="text-fmg-cyan mr-1.5">»</span>DIAGNÓSTICO Y REPARACIÓN
                             </h3>
                             <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed">
                                 Control de componentes internos, fuente de alimentación y almacenamiento.
@@ -817,16 +735,16 @@
 
                     <!-- TRABAJO 6 -->
                     <article onclick="abrirLightbox(this)"
-                             data-title="Respaldo y Puesta a Punto"
+                             data-title="Backup y Puesta a Punto"
                              data-desc="Respaldo de archivos, actualización de drivers y control general de temperaturas en Quilmes."
                              class="work-card group cursor-pointer rounded-2xl bg-fmg-card border border-fmg-border hover:border-fmg-cyan overflow-hidden transition-all flex flex-col text-center">
-                        <div class="relative aspect-[4/3] w-full bg-[#141414] border-b border-fmg-border overflow-hidden flex items-center justify-center">
+                        <div class="relative aspect-[4/3] w-full bg-fmg-surface border-b border-fmg-border overflow-hidden flex items-center justify-center">
                             <img src="trabajo-6.jpg"
-                                 alt="Respaldo y optimización de computadoras en Quilmes - FMG INFORMATICA"
+                                 alt="Backup y optimización de computadoras en Quilmes - FMG INFORMATICA"
                                  loading="lazy"
                                  onerror="mostrarRespaldoFoto(this)"
                                  class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105">
-                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-[#141414] border border-[#262626]">
+                            <div class="work-fallback hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-fmg-surface">
                                 <div class="w-12 h-12 rounded-full border border-fmg-cyan/70 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
@@ -839,7 +757,7 @@
                         </div>
                         <div class="p-6 flex-1 flex flex-col items-center justify-center text-center">
                             <h3 class="font-display font-bold text-sm sm:text-base text-white tracking-wider uppercase mb-2">
-                                <span class="text-fmg-cyan mr-1.5">»</span>RESPALDO Y PUESTA A PUNTO
+                                <span class="text-fmg-cyan mr-1.5">»</span>BACKUP Y PUESTA A PUNTO
                             </h3>
                             <p class="text-xs sm:text-sm text-fmg-gray leading-relaxed">
                                 Respaldo de archivos, actualización de drivers y control general de temperaturas.
@@ -851,90 +769,247 @@
         </section>
 
         <!-- =========================================================
-             COTIZADOR INTERACTIVO (#cotizador - MAX-W-2XL MX-AUTO)
+             PRESUPUESTO SIN CARGO (#presupuesto - DISEÑO INTERACTIVO ORIGINAL)
         ========================================================== -->
-        <section id="cotizador" class="py-16 sm:py-24 border-b border-fmg-border">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-2xl mx-auto rounded-3xl bg-fmg-card border border-fmg-border p-6 sm:p-10 text-center">
-                    <span class="font-display text-xs font-medium tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
-                        PRESUPUESTO SIN CARGO · QUILMES
+        <section id="presupuesto" class="py-16 sm:py-24 border-b border-fmg-border">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="font-display text-xs font-semibold tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
+                        COTIZADOR ONLINE · QUILMES
                     </span>
                     <h2 class="font-display font-bold text-2xl sm:text-4xl text-white tracking-[0.06em] uppercase mb-3">
-                        COTIZÁ TU <span class="text-fmg-cyan">EQUIPO</span>
+                        PRESUPUESTO <span class="text-fmg-cyan">SIN CARGO</span>
                     </h2>
-                    <p class="text-sm sm:text-base text-fmg-gray max-w-lg mx-auto mb-9">
-                        Elegí el tipo de equipo, seleccioná el servicio que necesitás y envianos tu consulta directa por WhatsApp.
+                    <p class="text-sm sm:text-base text-fmg-gray">
+                        Armá tu consulta en segundos seleccionando los servicios que necesitás, tu tipo de equipo y el detalle del problema.
                     </p>
+                </div>
 
-                    <div class="space-y-8">
-                        <!-- Paso 1: ÚNICAMENTE 2 OPCIONES CENTRADAS (PC de Escritorio y Notebook) -->
-                        <div>
-                            <span class="block font-display text-xs font-bold tracking-[0.12em] uppercase text-fmg-cyan mb-3.5 text-center">
-                                PASO 1 · TIPO DE EQUIPO
-                            </span>
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto" id="device-group" role="group" aria-label="Tipo de equipo">
-                                <button type="button" data-device="PC de Escritorio" aria-pressed="true"
-                                        class="device-option px-4 py-3.5 rounded-xl border border-fmg-cyan bg-fmg-black text-white font-semibold text-xs sm:text-sm transition-colors text-center">
-                                    PC de Escritorio
-                                </button>
-                                <button type="button" data-device="Notebook" aria-pressed="false"
-                                        class="device-option px-4 py-3.5 rounded-xl border border-fmg-border bg-fmg-black text-fmg-gray hover:text-white font-semibold text-xs sm:text-sm transition-colors text-center">
-                                    Notebook
-                                </button>
-                            </div>
-                        </div>
+                <!-- Contenedor Principal Centrado (max-w-4xl mx-auto) -->
+                <div class="max-w-4xl mx-auto rounded-3xl bg-fmg-card border border-fmg-border p-6 sm:p-10 text-center space-y-10">
 
-                        <!-- Paso 2: Elegir Servicio o Falla -->
-                        <div>
-                            <label for="service-select" class="block font-display text-xs font-bold tracking-[0.12em] uppercase text-fmg-cyan mb-3.5 text-center">
-                                PASO 2 · SERVICIO O FALLA
-                            </label>
-                            <select id="service-select"
-                                    class="w-full px-4 py-3.5 rounded-xl bg-fmg-black border border-fmg-border text-white text-sm font-medium text-center focus:outline-none focus:border-fmg-cyan transition-colors">
-                                <option value="Formateo e Instalación de Sistema Operativo">Formateo e Instalación de Sistema Operativo</option>
-                                <option value="Actualización a Disco SSD y Memoria RAM">Actualización a Disco SSD y Memoria RAM</option>
-                                <option value="Limpieza Interna y Cambio de Pasta Térmica">Limpieza Interna y Cambio de Pasta Térmica</option>
-                                <option value="Armado y Optimización de PC">Armado y Optimización de PC</option>
-                                <option value="Diagnóstico y Reparación de Fallas">Diagnóstico y Reparación de Fallas</option>
-                                <option value="Respaldo y Recuperación de Archivos">Respaldo y Recuperación de Archivos</option>
-                            </select>
-                        </div>
+                    <!-- PASO 01 — Seleccioná uno o más servicios -->
+                    <div>
+                        <span class="block font-display text-xs font-bold tracking-[0.14em] uppercase text-fmg-cyan mb-2 text-center">
+                            PASO 01 — SELECCIONÁ UNO O MÁS SERVICIOS
+                        </span>
+                        <p class="text-xs text-fmg-gray mb-6">
+                            Podés marcar uno o combinar varios servicios en la misma consulta.
+                        </p>
 
-                        <!-- Paso 3: Detalle Opcional -->
-                        <div>
-                            <label for="problem-note" class="block font-display text-xs font-bold tracking-[0.12em] uppercase text-fmg-cyan mb-2.5 text-center">
-                                PASO 3 · MARCA, MODELO O DETALLE DEL PROBLEMA (OPCIONAL)
-                            </label>
-                            <textarea id="problem-note" rows="3"
-                                      placeholder="Ej: Notebook Lenovo IdeaPad, tarda mucho en iniciar o levanta temperatura..."
-                                      class="w-full px-4 py-3.5 rounded-xl bg-fmg-black border border-fmg-border text-white placeholder-neutral-500 text-sm text-center focus:outline-none focus:border-fmg-cyan transition-colors"></textarea>
-                        </div>
+                        <div id="quote-services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                            <!-- Tarjeta 1 -->
+                            <button type="button" data-service="Mantenimiento Preventivo" aria-pressed="true"
+                                    class="quote-service-card is-selected relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-5 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-11 h-11 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M12 8a4 4 0 100 8 4 4 0 000-8z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs text-white tracking-wider uppercase leading-snug">
+                                    Mantenimiento Preventivo
+                                </span>
+                            </button>
 
-                        <!-- Vista Previa y Botón Directo a WhatsApp -->
-                        <div class="rounded-2xl bg-fmg-black border border-fmg-border p-6 text-center">
-                            <span class="block font-display text-[11px] font-bold tracking-[0.14em] text-fmg-cyan uppercase mb-3 text-center">
-                                RESUMEN DE TU CONSULTA
-                            </span>
+                            <!-- Tarjeta 2 -->
+                            <button type="button" data-service="Diagnóstico y Reparación" aria-pressed="false"
+                                    class="quote-service-card relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-5 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold text-transparent transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-11 h-11 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs text-white tracking-wider uppercase leading-snug">
+                                    Diagnóstico y Reparación
+                                </span>
+                            </button>
 
-                            <div id="message-preview" class="p-4 rounded-xl bg-fmg-card border border-fmg-border text-sm text-white leading-relaxed text-center mb-6">
-                                <!-- Actualizado dinámicamente por JS -->
-                            </div>
+                            <!-- Tarjeta 3 -->
+                            <button type="button" data-service="Actualización a SSD y RAM" aria-pressed="false"
+                                    class="quote-service-card relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-5 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold text-transparent transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-11 h-11 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs text-white tracking-wider uppercase leading-snug">
+                                    Actualización a SSD y RAM
+                                </span>
+                            </button>
 
-                            <a id="send-wa-btn" href="https://wa.me/5491161363741" target="_blank" rel="noopener noreferrer"
-                               class="w-full sm:w-auto sm:min-w-[300px] py-4 px-8 rounded-full bg-fmg-wa hover:brightness-105 text-fmg-black font-display font-black text-xs sm:text-sm tracking-[0.14em] uppercase transition-all inline-flex items-center justify-center gap-2.5 mx-auto">
-                                ENVIAR CONSULTA POR WHATSAPP
-                            </a>
-                            <p class="text-xs text-center text-fmg-gray mt-3">
-                                Atención directa en Quilmes, Buenos Aires
-                            </p>
+                            <!-- Tarjeta 4 -->
+                            <button type="button" data-service="Formateo e Instalación de SO" aria-pressed="false"
+                                    class="quote-service-card relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-5 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold text-transparent transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-11 h-11 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs text-white tracking-wider uppercase leading-snug">
+                                    Formateo e Instalación de SO
+                                </span>
+                            </button>
+
+                            <!-- Tarjeta 5 -->
+                            <button type="button" data-service="Armado de PC a Medida" aria-pressed="false"
+                                    class="quote-service-card relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-5 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold text-transparent transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-11 h-11 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs text-white tracking-wider uppercase leading-snug">
+                                    Armado de PC a Medida
+                                </span>
+                            </button>
+
+                            <!-- Tarjeta 6 -->
+                            <button type="button" data-service="Backup y Respaldo" aria-pressed="false"
+                                    class="quote-service-card relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-5 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold text-transparent transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-11 h-11 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3 mx-auto">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs text-white tracking-wider uppercase leading-snug">
+                                    Backup y Respaldo
+                                </span>
+                            </button>
                         </div>
                     </div>
+
+                    <!-- PASO 02 — Tipo de equipo (ÚNICAMENTE PC de Escritorio y Notebook) -->
+                    <div>
+                        <span class="block font-display text-xs font-bold tracking-[0.14em] uppercase text-fmg-cyan mb-5 text-center">
+                            PASO 02 — TIPO DE EQUIPO
+                        </span>
+
+                        <div id="quote-device-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl mx-auto">
+                            <!-- PC de Escritorio -->
+                            <button type="button" data-device="PC de Escritorio" aria-pressed="true"
+                                    class="quote-device-card is-selected relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-6 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-12 h-12 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3.5 mx-auto">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <rect x="2" y="4" width="13" height="10" rx="2"/>
+                                        <path stroke-linecap="round" d="M6 18h5M8.5 14v4"/>
+                                        <rect x="17" y="4" width="5" height="14" rx="1.5"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase">
+                                    PC de Escritorio
+                                </span>
+                            </button>
+
+                            <!-- Notebook -->
+                            <button type="button" data-device="Notebook" aria-pressed="false"
+                                    class="quote-device-card relative rounded-2xl bg-fmg-black border border-fmg-border hover:border-fmg-cyan/70 p-6 transition-all flex flex-col items-center justify-center text-center">
+                                <span class="check-badge absolute top-3.5 right-3.5 w-5 h-5 rounded-full border border-fmg-border flex items-center justify-center text-[11px] font-bold text-transparent transition-colors">
+                                    ✓
+                                </span>
+                                <div class="w-12 h-12 rounded-full border border-fmg-cyan/60 flex items-center justify-center text-fmg-cyan mb-3.5 mx-auto">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                        <rect x="4" y="5" width="16" height="11" rx="2"/>
+                                        <path stroke-linecap="round" d="M2 18h20"/>
+                                    </svg>
+                                </div>
+                                <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase">
+                                    Notebook
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- PASO 03 — Contanos qué le pasa a tu equipo (opcional) -->
+                    <div>
+                        <span class="block font-display text-xs font-bold tracking-[0.14em] uppercase text-fmg-cyan mb-2 text-center">
+                            PASO 03 — CONTANOS QUÉ LE PASA A TU EQUIPO (OPCIONAL)
+                        </span>
+                        <p class="text-xs text-fmg-gray mb-5">
+                            Tocá un síntoma frecuente para agregarlo o escribí los detalles del modelo o falla.
+                        </p>
+
+                        <!-- Botones Rápidos de Síntomas -->
+                        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-5">
+                            <button type="button"
+                                    onclick="agregarSintomaRapido('Tarda mucho en prender', 'Actualización a SSD y RAM')"
+                                    class="px-4 py-2 rounded-full bg-fmg-black hover:bg-fmg-cyan/15 border border-fmg-border hover:border-fmg-cyan text-xs font-medium text-white transition-colors">
+                                + Tarda mucho en prender
+                            </button>
+                            <button type="button"
+                                    onclick="agregarSintomaRapido('Calienta o hace ruido', 'Mantenimiento Preventivo')"
+                                    class="px-4 py-2 rounded-full bg-fmg-black hover:bg-fmg-cyan/15 border border-fmg-border hover:border-fmg-cyan text-xs font-medium text-white transition-colors">
+                                + Calienta o hace ruido
+                            </button>
+                            <button type="button"
+                                    onclick="agregarSintomaRapido('Pantalla azul / Virus', 'Diagnóstico y Reparación')"
+                                    class="px-4 py-2 rounded-full bg-fmg-black hover:bg-fmg-cyan/15 border border-fmg-border hover:border-fmg-cyan text-xs font-medium text-white transition-colors">
+                                + Pantalla azul / Virus
+                            </button>
+                            <button type="button"
+                                    onclick="agregarSintomaRapido('Mejorar rendimiento', 'Actualización a SSD y RAM')"
+                                    class="px-4 py-2 rounded-full bg-fmg-black hover:bg-fmg-cyan/15 border border-fmg-border hover:border-fmg-cyan text-xs font-medium text-white transition-colors">
+                                + Mejorar rendimiento
+                            </button>
+                        </div>
+
+                        <label for="problem-note" class="sr-only">Detalles del problema o modelo</label>
+                        <textarea id="problem-note" rows="3"
+                                  placeholder="Ej: Notebook Lenovo IdeaPad, tarda mucho en iniciar o levanta temperatura..."
+                                  class="w-full max-w-2xl mx-auto block px-4 py-3.5 rounded-2xl bg-fmg-black border border-fmg-border text-white placeholder-neutral-500 text-sm text-center focus:outline-none focus:border-fmg-cyan transition-colors"></textarea>
+                    </div>
+
+                    <!-- VISTA PREVIA DEL MENSAJE EN TIEMPO REAL -->
+                    <div class="max-w-2xl mx-auto rounded-2xl bg-fmg-black border border-fmg-border p-6 sm:p-8 text-center">
+                        <span class="block font-display text-[11px] font-bold tracking-[0.14em] text-fmg-cyan uppercase mb-3 text-center">
+                            VISTA PREVIA DEL MENSAJE
+                        </span>
+
+                        <div id="message-preview" class="p-4 sm:p-5 rounded-xl bg-fmg-surface border border-fmg-border text-sm text-white leading-relaxed text-center mb-6">
+                            <!-- Generado dinámicamente por JS -->
+                        </div>
+
+                        <a id="send-wa-btn" href="https://wa.me/5491161363741" target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto sm:min-w-[320px] py-4 px-8 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-extrabold text-xs sm:text-sm tracking-[0.14em] uppercase transition-all inline-flex items-center justify-center gap-3 mx-auto shadow-lg shadow-fmg-cyan/20">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                            </svg>
+                            <span>ENVIAR CONSULTA POR WHATSAPP</span>
+                        </a>
+                        <p class="text-xs text-center text-fmg-gray mt-3.5">
+                            Atención directa en Quilmes, Buenos Aires · Presupuesto sin cargo
+                        </p>
+                    </div>
+
                 </div>
             </div>
         </section>
 
         <!-- =========================================================
-             MÉTODOS DE PAGO (EXCLUSIVAMENTE EFECTIVO Y TRANSFERENCIA)
+             MÉTODOS DE PAGO (#pagos - ÚNICAMENTE EFECTIVO Y TRANSFERENCIA)
         ========================================================== -->
         <section id="pagos" class="py-16 sm:py-20 border-b border-fmg-border">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -944,7 +1019,7 @@
                             <svg viewBox="0 0 100 100" class="w-12 h-12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Métodos de pago: Efectivo y Transferencia">
                                 <rect x="18" y="34" width="64" height="32" rx="4" stroke="#38B6FF" stroke-width="4.5"/>
                                 <circle cx="50" cy="50" r="9" stroke="#38B6FF" stroke-width="4"/>
-                                <text x="50" y="54.5" text-anchor="middle" fill="#38B6FF" font-family="Orbitron, sans-serif" font-size="13" font-weight="900">$</text>
+                                <text x="50" y="54.5" text-anchor="middle" fill="#38B6FF" font-family="Orbitron, sans-serif" font-size="13" font-weight="800">$</text>
                             </svg>
                         </div>
 
@@ -952,7 +1027,7 @@
                             MÉTODOS DE PAGO
                         </h2>
                         <p class="text-sm sm:text-base text-fmg-gray">
-                            Abonás al retirar o recibir tu equipo probado y funcionando.
+                            Abonás al retirar o recibir tu equipo probado y funcionando en Quilmes.
                         </p>
                     </div>
 
@@ -993,43 +1068,12 @@
         </section>
 
         <!-- =========================================================
-             OPINIONES EN GOOGLE (CENTRADO SIN RESEÑAS INVENTADAS)
+             PREGUNTAS FRECUENTES (#faq - ACORDEÓN CENTRADO)
         ========================================================== -->
-        <section id="opiniones" class="py-16 sm:py-20 border-b border-fmg-border">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-2xl mx-auto rounded-3xl bg-fmg-card border border-fmg-border p-8 sm:p-10 text-center flex flex-col items-center">
-                    <span class="font-display text-xs font-medium tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
-                        VALORACIÓN DE CLIENTES · QUILMES
-                    </span>
-                    <h2 class="font-display font-bold text-xl sm:text-3xl text-white tracking-[0.06em] uppercase mb-3">
-                        TU OPINIÓN EN <span class="text-fmg-cyan">GOOGLE</span>
-                    </h2>
-                    <p class="text-sm sm:text-base text-fmg-gray max-w-xl mx-auto leading-relaxed mb-7">
-                        Si ya trajiste tu computadora o notebook a FMG INFORMATICA en Quilmes, podés compartir tu experiencia en Google para ayudar a otros vecinos a encontrarnos.
-                    </p>
-                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a href="https://www.google.com/search?q=FMG+Informatica+Quilmes"
-                           target="_blank" rel="noopener noreferrer"
-                           class="px-7 py-3.5 rounded-full border border-fmg-cyan text-fmg-cyan hover:bg-fmg-cyan hover:text-fmg-black font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            DEJAR VALORACIÓN EN GOOGLE
-                        </a>
-                        <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta%20en%20Quilmes."
-                           target="_blank" rel="noopener noreferrer"
-                           class="px-7 py-3.5 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-bold text-xs tracking-[0.12em] uppercase transition-colors">
-                            CONSULTAR POR WHATSAPP
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- =========================================================
-             PREGUNTAS FRECUENTES (#preguntas - MAX-W-2XL MX-AUTO)
-        ========================================================== -->
-        <section id="preguntas" class="py-16 sm:py-24 border-b border-fmg-border">
+        <section id="faq" class="py-16 sm:py-24 border-b border-fmg-border">
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center mb-12">
-                    <span class="font-display text-xs font-medium tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
+                    <span class="font-display text-xs font-semibold tracking-[0.14em] text-fmg-cyan uppercase block mb-2">
                         INFORMACIÓN ÚTIL
                     </span>
                     <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-[0.06em] uppercase">
@@ -1043,7 +1087,7 @@
                         <button type="button" aria-expanded="true"
                                 class="accordion-trigger w-full px-6 py-5 text-center flex flex-col sm:flex-row items-center justify-center gap-2.5">
                             <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase text-center">
-                                <span class="text-fmg-cyan mr-2">»</span>¿DÓNDE SE ENCUENTRAN UBICADOS?
+                                <span class="text-fmg-cyan mr-2">»</span>¿EL PRESUPUESTO TIENE COSTO?
                             </span>
                             <svg class="accordion-icon w-4 h-4 text-fmg-cyan shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
@@ -1052,7 +1096,7 @@
                         <div class="accordion-panel">
                             <div class="accordion-inner px-6">
                                 <p class="pb-5 text-sm text-fmg-gray leading-relaxed text-center">
-                                    Nos encontramos exclusivamente en <strong class="text-white font-semibold">Quilmes, Buenos Aires</strong>. Coordinamos día y horario por WhatsApp para que acerques tu equipo con total comodidad.
+                                    No. Evaluamos el estado de tu equipo y te pasamos el presupuesto detallado <strong class="text-white font-semibold">sin cargo y sin compromiso</strong> antes de realizar cualquier trabajo.
                                 </p>
                             </div>
                         </div>
@@ -1063,7 +1107,7 @@
                         <button type="button" aria-expanded="false"
                                 class="accordion-trigger w-full px-6 py-5 text-center flex flex-col sm:flex-row items-center justify-center gap-2.5">
                             <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase text-center">
-                                <span class="text-fmg-cyan mr-2">»</span>¿CUÁNTO DEMORA CADA TRABAJO?
+                                <span class="text-fmg-cyan mr-2">»</span>¿DÓNDE REALIZAN LA ATENCIÓN?
                             </span>
                             <svg class="accordion-icon w-4 h-4 text-fmg-cyan shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
@@ -1072,7 +1116,7 @@
                         <div class="accordion-panel">
                             <div class="accordion-inner px-6">
                                 <p class="pb-5 text-sm text-fmg-gray leading-relaxed text-center">
-                                    Los servicios de limpieza interna, cambio de pasta térmica, formateo e instalación de disco SSD suelen realizarse en el día o dentro de las 24 a 48 horas, según el estado del equipo y la cantidad de información a respaldar.
+                                    Atendemos exclusivamente en <strong class="text-white font-semibold">Quilmes, Buenos Aires</strong>. Coordinamos día y horario por WhatsApp para que acerques tu computadora o notebook de forma rápida y segura.
                                 </p>
                             </div>
                         </div>
@@ -1083,7 +1127,7 @@
                         <button type="button" aria-expanded="false"
                                 class="accordion-trigger w-full px-6 py-5 text-center flex flex-col sm:flex-row items-center justify-center gap-2.5">
                             <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase text-center">
-                                <span class="text-fmg-cyan mr-2">»</span>¿QUÉ FORMAS DE PAGO ACEPTAN?
+                                <span class="text-fmg-cyan mr-2">»</span>¿LOS TRABAJOS TIENEN GARANTÍA?
                             </span>
                             <svg class="accordion-icon w-4 h-4 text-fmg-cyan shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
@@ -1092,7 +1136,7 @@
                         <div class="accordion-panel">
                             <div class="accordion-inner px-6">
                                 <p class="pb-5 text-sm text-fmg-gray leading-relaxed text-center">
-                                    Aceptamos únicamente <strong class="text-white font-semibold">Efectivo</strong> y <strong class="text-white font-semibold">Transferencia</strong> (bancaria o digital) al momento de retirar o recibir tu equipo.
+                                    Sí. Todos nuestros trabajos técnicos y componentes nuevos instalados cuentan con garantía, y realizamos respaldo previo de tus archivos importantes antes de intervenir el sistema.
                                 </p>
                             </div>
                         </div>
@@ -1103,7 +1147,7 @@
                         <button type="button" aria-expanded="false"
                                 class="accordion-trigger w-full px-6 py-5 text-center flex flex-col sm:flex-row items-center justify-center gap-2.5">
                             <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase text-center">
-                                <span class="text-fmg-cyan mr-2">»</span>¿LOS TRABAJOS CUENTAN CON RESPALDO Y GARANTÍA?
+                                <span class="text-fmg-cyan mr-2">»</span>¿CUÁNTO DEMORA LA ENTREGA DEL EQUIPO?
                             </span>
                             <svg class="accordion-icon w-4 h-4 text-fmg-cyan shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
@@ -1112,7 +1156,27 @@
                         <div class="accordion-panel">
                             <div class="accordion-inner px-6">
                                 <p class="pb-5 text-sm text-fmg-gray leading-relaxed text-center">
-                                    Sí. Todos nuestros trabajos técnicos y componentes instalados cuentan con garantía, y realizamos respaldo previo de tus archivos importantes antes de intervenir el sistema.
+                                    Los trabajos de mantenimiento preventivo, cambio de pasta térmica, formateo e instalación de disco SSD suelen completarse en el día o dentro de las 24 a 48 horas según la complejidad y el respaldo de datos requerido.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="accordion-item rounded-2xl bg-fmg-card border border-fmg-border text-center" data-open="false">
+                        <button type="button" aria-expanded="false"
+                                class="accordion-trigger w-full px-6 py-5 text-center flex flex-col sm:flex-row items-center justify-center gap-2.5">
+                            <span class="font-display font-bold text-xs sm:text-sm text-white tracking-wider uppercase text-center">
+                                <span class="text-fmg-cyan mr-2">»</span>¿QUÉ MEDIOS DE PAGO ACEPTAN?
+                            </span>
+                            <svg class="accordion-icon w-4 h-4 text-fmg-cyan shrink-0 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div class="accordion-panel">
+                            <div class="accordion-inner px-6">
+                                <p class="pb-5 text-sm text-fmg-gray leading-relaxed text-center">
+                                    Aceptamos únicamente <strong class="text-white font-semibold">Efectivo</strong> y <strong class="text-white font-semibold">Transferencia</strong> bancaria o digital al momento de retirar o recibir tu equipo.
                                 </p>
                             </div>
                         </div>
@@ -1145,19 +1209,22 @@
                 </svg>
             </div>
 
-            <h3 class="font-display font-black text-xl sm:text-2xl tracking-[0.16em] text-white uppercase mb-2">
-                FMG INFORMATICA — QUILMES, BUENOS AIRES
+            <h3 class="font-display font-extrabold text-xl sm:text-2xl tracking-[0.16em] text-white uppercase mb-2">
+                FMG INFORMATICA
             </h3>
             <p class="text-sm text-fmg-gray max-w-md mx-auto mb-7">
-                Servicio técnico de computadoras y notebooks en Quilmes, Buenos Aires.
+                Quilmes, Buenos Aires · Servicio técnico de computadoras y notebooks.
             </p>
 
-            <!-- Botón de WhatsApp (sin número visible) -->
+            <!-- Botón de Contacto por WhatsApp (sin número visible) -->
             <div class="flex items-center justify-center mb-9">
-                <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta."
+                <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20hacer%20una%20consulta%20en%20Quilmes."
                    target="_blank" rel="noopener noreferrer"
-                   class="px-8 py-3.5 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-black text-xs tracking-[0.14em] uppercase transition-colors">
-                    CONTACTANOS POR WHATSAPP
+                   class="inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-fmg-cyan hover:bg-fmg-cyanLight text-fmg-black font-display font-extrabold text-xs tracking-[0.14em] uppercase transition-colors">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                    </svg>
+                    <span>CONTACTANOS POR WHATSAPP</span>
                 </a>
             </div>
 
@@ -1187,7 +1254,7 @@
                     class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-fmg-black/90 hover:bg-fmg-cyan text-white hover:text-fmg-black border border-fmg-border flex items-center justify-center font-display font-bold text-sm transition-colors">
                 ✕
             </button>
-            <div class="w-full max-h-[65vh] bg-[#141414] flex items-center justify-center overflow-hidden border-b border-fmg-border">
+            <div class="w-full max-h-[65vh] bg-fmg-surface flex items-center justify-center overflow-hidden border-b border-fmg-border">
                 <img id="lightbox-img" src="" alt="" class="w-full max-h-[65vh] object-contain mx-auto">
             </div>
             <div class="p-6 text-center">
@@ -1200,9 +1267,9 @@
     <!-- =========================================================
          BOTÓN FLOTANTE FIJO DE WHATSAPP (SIN NÚMERO DE TELÉFONO)
     ========================================================== -->
-    <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20consultar%20por%20un%20servicio."
+    <a href="https://wa.me/5491161363741?text=Hola%20FMG%20INFORMATICA!%20Quisiera%20consultar%20por%20un%20servicio%20en%20Quilmes."
        target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp"
-       class="fixed bottom-5 right-5 z-50 flex items-center justify-center gap-2.5 bg-fmg-wa hover:brightness-105 text-fmg-black font-display font-black px-4 py-3.5 rounded-full shadow-xl transition-transform hover:scale-105">
+       class="fixed bottom-5 right-5 z-50 flex items-center justify-center gap-2.5 bg-fmg-wa hover:brightness-105 text-fmg-black font-display font-extrabold px-4 py-3.5 rounded-full shadow-xl transition-transform hover:scale-105">
         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M20.52 3.48A11.82 11.82 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 012.89 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
         </svg>
@@ -1210,15 +1277,16 @@
     </a>
 
     <!-- =========================================================
-         JAVASCRIPT PURO SIN DEPENDENCIAS NI ERRORES
+         JAVASCRIPT PURO (COTIZADOR MULTISELECCIÓN + VISTA PREVIA)
     ========================================================== -->
     <script>
         (function () {
             const WHATSAPP_NUMBER = '5491161363741';
+            const selectedServices = new Set(['Mantenimiento Preventivo']);
             let selectedDevice = 'PC de Escritorio';
 
-            const deviceButtons = document.querySelectorAll('.device-option');
-            const serviceSelect = document.getElementById('service-select');
+            const serviceCards = document.querySelectorAll('.quote-service-card');
+            const deviceCards = document.querySelectorAll('.quote-device-card');
             const problemNote = document.getElementById('problem-note');
             const messagePreview = document.getElementById('message-preview');
             const sendWaBtn = document.getElementById('send-wa-btn');
@@ -1235,13 +1303,47 @@
                 }, 2800);
             }
 
+            function syncServiceCardsUI() {
+                serviceCards.forEach(function (card) {
+                    const name = card.getAttribute('data-service');
+                    const badge = card.querySelector('.check-badge');
+                    if (selectedServices.has(name)) {
+                        card.classList.add('is-selected');
+                        card.setAttribute('aria-pressed', 'true');
+                        if (badge) badge.classList.remove('text-transparent');
+                    } else {
+                        card.classList.remove('is-selected');
+                        card.setAttribute('aria-pressed', 'false');
+                        if (badge) badge.classList.add('text-transparent');
+                    }
+                });
+            }
+
+            function syncDeviceCardsUI() {
+                deviceCards.forEach(function (card) {
+                    const device = card.getAttribute('data-device');
+                    const badge = card.querySelector('.check-badge');
+                    if (device === selectedDevice) {
+                        card.classList.add('is-selected');
+                        card.setAttribute('aria-pressed', 'true');
+                        if (badge) badge.classList.remove('text-transparent');
+                    } else {
+                        card.classList.remove('is-selected');
+                        card.setAttribute('aria-pressed', 'false');
+                        if (badge) badge.classList.add('text-transparent');
+                    }
+                });
+            }
+
             function renderWhatsAppMessage() {
-                const serviceValue = serviceSelect.value;
+                const servicesList = selectedServices.size > 0
+                    ? Array.from(selectedServices).join(', ')
+                    : 'Consulta general / Diagnóstico';
                 const extra = problemNote.value.trim();
 
-                let text = 'Hola FMG INFORMATICA! Quisiera pedir un presupuesto en Quilmes:\n';
+                let text = 'Hola FMG INFORMATICA! Quisiera pedir un presupuesto sin cargo en Quilmes:\n';
                 text += '» Equipo: ' + selectedDevice + '\n';
-                text += '» Servicio: ' + serviceValue;
+                text += '» Servicios: ' + servicesList;
                 if (extra) {
                     text += '\n» Detalle: ' + extra;
                 }
@@ -1255,38 +1357,59 @@
                 sendWaBtn.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(text);
             }
 
-            deviceButtons.forEach(function (btn) {
-                btn.addEventListener('click', function () {
-                    deviceButtons.forEach(function (item) {
-                        item.setAttribute('aria-pressed', 'false');
-                        item.classList.remove('border-fmg-cyan', 'text-white');
-                        item.classList.add('border-fmg-border', 'text-fmg-gray');
-                    });
-                    btn.setAttribute('aria-pressed', 'true');
-                    btn.classList.remove('border-fmg-border', 'text-fmg-gray');
-                    btn.classList.add('border-fmg-cyan', 'text-white');
-                    selectedDevice = btn.getAttribute('data-device');
+            // Alternar selección de tarjetas en Paso 01
+            serviceCards.forEach(function (card) {
+                card.addEventListener('click', function () {
+                    const serviceName = card.getAttribute('data-service');
+                    if (selectedServices.has(serviceName)) {
+                        if (selectedServices.size === 1) {
+                            showToast('Mantené al menos un servicio seleccionado');
+                            return;
+                        }
+                        selectedServices.delete(serviceName);
+                    } else {
+                        selectedServices.add(serviceName);
+                    }
+                    syncServiceCardsUI();
                     renderWhatsAppMessage();
                 });
             });
 
-            serviceSelect.addEventListener('change', renderWhatsAppMessage);
+            // Seleccionar tipo de equipo en Paso 02
+            deviceCards.forEach(function (card) {
+                card.addEventListener('click', function () {
+                    selectedDevice = card.getAttribute('data-device');
+                    syncDeviceCardsUI();
+                    renderWhatsAppMessage();
+                });
+            });
+
+            // Sincronización desde los botones "Cotizar este servicio »" de la sección Servicios
+            window.cotizarDesdeServicio = function (serviceName) {
+                selectedServices.add(serviceName);
+                syncServiceCardsUI();
+                renderWhatsAppMessage();
+                showToast('Agregado: ' + serviceName);
+                document.getElementById('presupuesto').scrollIntoView({ behavior: 'smooth' });
+            };
+
+            // Botones rápidos de síntomas en Paso 03
+            window.agregarSintomaRapido = function (symptomText, relatedService) {
+                if (relatedService) {
+                    selectedServices.add(relatedService);
+                    syncServiceCardsUI();
+                }
+                const current = problemNote.value.trim();
+                if (!current) {
+                    problemNote.value = symptomText;
+                } else if (!current.toLowerCase().includes(symptomText.toLowerCase())) {
+                    problemNote.value = current + '. ' + symptomText;
+                }
+                renderWhatsAppMessage();
+                showToast('Detalle agregado a la consulta');
+            };
+
             problemNote.addEventListener('input', renderWhatsAppMessage);
-
-            window.seleccionarServicio = function (serviceName) {
-                serviceSelect.value = serviceName;
-                renderWhatsAppMessage();
-                showToast('Seleccionado: ' + serviceName);
-                document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
-            };
-
-            window.aplicarSintoma = function (serviceName, noteText) {
-                serviceSelect.value = serviceName;
-                problemNote.value = noteText;
-                renderWhatsAppMessage();
-                showToast('Consulta cargada en el cotizador');
-                document.getElementById('cotizador').scrollIntoView({ behavior: 'smooth' });
-            };
 
             // Acordeón accesible de Preguntas Frecuentes
             const accordionItems = document.querySelectorAll('.accordion-item');
@@ -1373,9 +1496,10 @@
                 }
             });
 
+            syncServiceCardsUI();
+            syncDeviceCardsUI();
             renderWhatsAppMessage();
         })();
     </script>
 </body>
 </html>
-```
